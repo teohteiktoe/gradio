@@ -1,0 +1,8 @@
+gradio
+groq
+gunicorn
+flask
+pytz
+pysqlite3
+scikit-learn
+joblib
